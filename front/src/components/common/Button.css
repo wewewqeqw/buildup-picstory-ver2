@@ -1,0 +1,65 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(63, 111, 224, 0.25);
+}
+
+/* 크기 */
+.btn--sm {
+    height: 40px;
+    padding: 0 20px;
+    font-size: 14px;
+}
+
+.btn--md {
+    height: 48px;
+    padding: 0 24px;
+    font-size: 15px;
+}
+
+.btn--lg {
+    height: 56px;
+    padding: 0 10px 0 28px;
+    font-size: 16px;
+}
+
+/* 색 */
+.btn--primary {
+    background: var(--color-primary-deep);
+    color: #fff;
+}
+
+.btn--outline {
+    background: #fff;
+    color: var(--color-primary-deep);
+    border: 1px solid var(--color-line);
+}
+
+.btn--white {
+    background: #fff;
+    color: var(--color-navy);
+}
+
+/* 오른쪽 흰 원 */
+.btn__knob {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.btn--white .btn__knob {
+    background: var(--color-primary-soft);
+    color: var(--color-primary-deep);
+}

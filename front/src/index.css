@@ -1,0 +1,100 @@
+/* 1. 디자인 토큰 (Figma "Picstory 토큰"과 같은 이름으로) */
+:root {
+    --color-primary: #5b8def;
+    --color-primary-deep: #3f6fe0;
+    --color-primary-soft: #eaf1fe;
+    --color-navy: #24479a;
+    --color-coral: #ff7a59;
+    --color-highlight: #ffd86b;
+    --color-text: #1f2633;
+    --color-text-sub: #5a6375;
+    --color-text-weak: #8a93a6;
+    --color-line: #e5e9f2;
+    --color-bg-soft: #f7f9fe;
+
+    /* 파스텔 (테이프·달력 칸) */
+    --pastel-purple: #c3b5f5;
+    --pastel-pink: #f9a8bd;
+    --pastel-blue: #a7cdf6;
+    --pastel-orange: #ffc58f;
+    --pastel-mint: #9ed9bd;
+    --pastel-peach: #ffb595;
+    --pastel-yellow: #ffd666;
+
+    /* 스티커 (components/deco) */
+    --sticker-heart: #ff8fa8;
+    --sticker-star: #ffd166;
+    --sticker-sun: #ffb547;
+    --sticker-camera: #9cc3ff;
+    --sticker-spark: #7fa6f5;
+    --sticker-border: #fff;
+    --shadow-sticker: drop-shadow(0 4px 6px rgba(36, 71, 154, 0.18));
+
+    --font-base: 'Noto Sans KR', sans-serif;
+    --font-hand: 'Nanum Pen Script', cursive;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --shadow-card: 0 12px 32px rgba(31, 38, 51, 0.08);
+
+    --container: 1440px;
+    --gutter: 24px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-base);
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+}
+
+@media (max-width: 768px) {
+    :root {
+        --gutter: 20px;
+    }
+
+    body {
+        word-break: keep-all;
+        /* 한글을 단어 단위로 줄바꿈 */
+    }
+}
